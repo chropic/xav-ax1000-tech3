@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Proprietary firmware and extracted images stay local. See firmwares/README.md
+# and research/README.md for acquisition and expected hashes.
+firmwares/*
+!firmwares/README.md
+!firmwares/SHA256SUMS.txt
+
+# Derived data is reproducible from the local firmware.
+research/*
+!research/README.md
+
+*.log
+.DS_Store
