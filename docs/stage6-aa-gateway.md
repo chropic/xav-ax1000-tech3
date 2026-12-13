@@ -7,7 +7,7 @@ instructions. Stock code calls that entry with `BLX` at, among other places,
 those calls. `aa-full` also overwrites code inside the same function at
 `0x4C820`. No image was flashed. Start from stock for further work.
 
-| Artifact under `research/poc/` | Historical change | SHA-256 |
+| Artifact (local `research/poc/`, not committed) | Historical change | SHA-256 |
 |---|---|---|
 | `LSO1272_aabind.FIR` | Retarget `0x756E4` to a wrapper that calls `0x76F6E`, then `0x51364` if `[0xB1EFC8]` is non-null; return zero. | `cb2194f513ba8797c2e9cd0d0f2cc9cd5c017af69015f6e141a8767719629f28` |
 | `LSO1272_aafull.FIR` | Same bind wrapper, plus retarget `0x2BA0` to a wrapper that calls `0x7ED4` then `0xD9A60(3, 0)`. | `3669481a34973844de8867853078510a56e4f03527237e9b5fe9d81ce76c1651` |
